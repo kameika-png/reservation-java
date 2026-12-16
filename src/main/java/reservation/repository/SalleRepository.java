@@ -1,0 +1,13 @@
+package reservation.repository;
+
+import java.util.List;
+import java.util.Optional;
+
+import reservation.domain.Salle;
+
+public interface SalleRepository{
+    Salle save(Salle salle);
+    Optional<Salle> findById(Long id);
+    List<Salle> findAll();
+    boolean existsByNom(String nom);
+}
